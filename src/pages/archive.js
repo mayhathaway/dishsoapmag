@@ -23,10 +23,27 @@ const Masthead = () => {
       <Head title="archive"/>
 
 
+<h1 className={issueStyles.heading}>december 2026</h1>
+      <div className={layoutStyles.mission}>
+          <div className={issueStyles.parent}>
+            <div className={issueStyles.bottomMargin}>
+
+              <Link to="/12-1-26">
+<h2 className={archiveStyles.piecelink}>Brian</h2>
+            </Link>
+            <p>beste yılmaz</p>
+
+              </div>
+            </div>
+          </div>
+          <br></br>
+          <br></br>
+
 <h1 className={issueStyles.heading}>november 2026</h1>
       <div className={layoutStyles.mission}>
           <div className={issueStyles.parent}>
             <div className={issueStyles.bottomMargin}>
+
 
               <Link to="/11-24-26">
 <h2 className={archiveStyles.piecelink}>My Father Would Have Loved This</h2>

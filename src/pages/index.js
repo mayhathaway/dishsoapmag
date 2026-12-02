@@ -47,30 +47,10 @@ const IndexPage = () => {
         <div className={cx(indexStyles.row, indexStyles.soapRow)}>
         <div className={cx(layoutStyles.content,indexStyles.new)}>
           <div className={indexStyles.missiontwo}>
-            <h3 className={indexStyles.postauthor}>Katherine Garrison</h3>
-            <h1 className={indexStyles.posttitle}>My Father Would Have Loved This</h1>
+            <h3 className={indexStyles.postauthor}>Beste Yılmaz</h3>
+            <h1 className={indexStyles.posttitle}>Brian</h1>
           <p className={indexStyles.posttext}>        
-<br></br>I inch the sliding door of my bathroom open and see there’s a miniature Liopleurodon in the tub. I shut the door—does a Liopleurodon need privacy? It thrashes and hisses when the door bangs.
-<br></br>
-<br></br>Rich coffee steam swirls from my mug, fogging my glasses, and a quick search tells me it’s not common for Liopleurodons to just appear—they’ve been extinct for 150 million years. 
-<br></br>
-<br></br><i>Did you see a dinosaur in the tub this morning?</i> I text my partner, Paul.
-<br></br>
-<br></br><i>What’s that supposed to mean? Are you feeling okay? Do you want me to send in the funeral notice?</i> Paul responds.
-<br></br>
-<br></br><i>No that’s fine, I’ll do it.</i>
-<br></br>
-<br></br>The typing dots come and go a couple of times before disappearing. I’m sure he’s too busy to deal with it today anyway.
-<br></br>
-<br></br>The Liopleurdon gnashes, spraying water across the walls while I brush my teeth. There’s no handbook for this in any corner of the internet I thumb through. There is some speculation that Nessie is a Liopleurodon tucked away on a quiet forum, though.
-<br></br>
-<br></br>The closest I can find is how to care for the only truly marine reptiles around today: sea snakes and turtles. But it can’t stay here, so I go to the supermarket and buy a plastic kid pool to put in the garden but realise keeping it in plain sight of people probably isn’t a good idea either. What would the neighbours say? I dig a pond in a neglected corner of our property instead. The ache between my shoulders is a welcome distraction from the to do list threatening to overwhelm me. Order flowers. Send notice to paper. Schedule ceremony date. Pick up ashes. Send invites. Write eulogy. 
-<br></br>
-<br></br>It turns out moving a Liopleurodon is quite difficult. Pinprick bites accumulate across my hands in my first attempt to wrangle it. Is Liopleurodon saliva harmful to humans? <i>Results inconclusive</i>. I feed it some fish sticks from the freezer, and it turns docile, allowing me to move it to the pond which I shroud with tall shrubs. The skin is knobbled but slick and cool like the salamanders I used to catch as a child.
-<br></br>
-<br></br>When Paul returns home, he comments that the new plants are nice but says nothing about the pond. I must’ve done a good job camouflaging it against man looks. Which is just as well because after his dismissal earlier and hours of watching the Liopleurodon paddle around the pond, I kind of want it to be my not-so-little secret. Were Liopleurodons intelligent? <i>Smart enough to partake in ambush attacks supposedly</i>. If he ever notices it, I’ll have to tell Paul not to swim in the pond. 
-<br></br>
-<br></br>Later, I leave Paul’s light snores in bed and beneath a starless, post-midnight sky the Liopleurodon learns my father would have loved it—a living fossil. It learns how every September, around this time, we would head to the tidal beaches to search for remnants of its cousins. That my father’s proudest find was a fossilised megalodon tooth. It turns on its side to survey me with a large, unblinking eye and snaps its jaw before sinking below the surface, leaving me alone.
+Brian holds the net together. He is raw, he is a swamp with the mud pooling in the middle. A frog hops around Brian and asks for forgiveness. Brian forgets some of his words, sometimes. He ties a bow around his tongue and hopes for the best. His perfume is what his mother picked out for him for his graduation. He didn’t care much for perfumes until his graduation. After that, he saw how scents, too, were like people hanging around the neck like an accessory. Brian knows how easy it is to snap a dry pine needle. He knows most necks tend to be thin, too. Brian sits down on soft armchairs and lifts his hips up to drag down a bit more. He closes his eyes and tilts his head back thinking about his own mouth under flashing lights, his mouth being the flashing lights. He has never taken hallucinogens before, but he believes his mind lets him go there without outer substances. Once, in a fever dream, he saw his reflection in a pile of clothes and realized life doesn’t change much past the third grade. He was in the third grade back then. Brian holds the net together. If someone were to eat him in a well coursed meal, he would taste chickeny in a complex, French way. Brian tells his friends how much he loves them but in the mirror sees his chest split open from lying. Brian is a deranged thief, a kleptomaniac, but not yet in practice. He is a sour smelling glue between fingers. Ask yourself why the weather is always cloudy in Brian’s memories, the ones you spectate, you pathological stalker. Ask yourself why he is always in a suit. Is it because I mentioned the graduation? You went lazy and stuck with the outfit. Ask yourself why his mother is always in the scene, bringing a basket of clean laundry in his room while he’s on the computer. Is it because of the graduation again? Ask yourself why he has no best friend, why he always keeps his nails too short and owns one single pencil. Is it because of the graduation again? Brian graduated only once in his life and he smelt good doing it. Brian liked the color green and publicly liked frogs because it was the relatable option out of other cold-blooded amphibians. The day he forgave the frog, he found out his back was covered in fungus. Brian held his own hand and wished this meant he would have mycelium growing on him. By this point, you know that he yearns for more unspeakable connections, doesn’t talk at all when he’s not with his friends, and that he will probably teach himself how to imitate birdcalls in the upcoming few years. Brian holds the net together. Occasionally, he falls on it. Brian holds the net together. Occasionally, it breaks anyway.
 
             </p>
           </div>
@@ -78,7 +58,7 @@ const IndexPage = () => {
           <div className={layoutStyles.content}>
           <div className={indexStyles.missiontwo}>
             <p>
-Katherine Garrison writes short fiction, cnf, and poetry often exploring themes through nature, food, the weird, or some mix of these. Her work has appeared or is forthcoming in Elegant Literature, Baubles from Bones, Superlative Literary Journal, Variety Pack, WordFire Press, Utopia Science Fiction Magazine, HAD, Small Wonders and others. She was nominated for Best Microfiction 2026. When not cooking or writing she loves going on long hikes with her partner and their dog, camping, birdwatching, foraging, gardening and being outside in general.  
+Born in 2004, Beste Yılmaz is a writer from Istanbul. She is currently a student at Boğaziçi University where she is president of the literature club in which she previously moderated the creative writing branch. She was nominated for Best Small Fictions 2027, and her work appears or is forthcoming in ANMLY, SoFloPoJo, The Ana, Third Coast, Flyway Journal, Molecule, and elsewhere.   
 </p>
               </div>
           </div>

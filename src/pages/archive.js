@@ -28,7 +28,7 @@ const Masthead = () => {
           <div className={issueStyles.parent}>
             <div className={issueStyles.bottomMargin}>
 
-              <Link to="/12-1-26">
+              <Link to="/12-1-27">
 <h2 className={archiveStyles.piecelink}>Brian</h2>
             </Link>
             <p>beste yılmaz</p>

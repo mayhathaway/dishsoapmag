@@ -20,6 +20,143 @@ const Masthead = () => {
     <Layout>
       <Head title="awards & nominations"/>
 
+
+      <h1 className={issueStyles.heading}>Pushcart Prize Nominees 2027</h1>
+      <div className={layoutStyles.mission}>
+          <div className={issueStyles.parent}>
+            <div className={issueStyles.bottomMargin}>
+
+<Link to="/9-1-26">
+<h2 className={archiveStyles.piecelink}>Suburban Fable</h2>
+            </Link>
+            <p>nicole brogdon</p>
+
+           <Link to="/7-7-26">
+        <h2 className={archiveStyles.piecelink}>Mom's Bigfoot</h2>
+                    </Link>
+                    <p>ashley w. cundiff</p>
+
+    <Link to="/4-28-26">
+            <h2 className={archiveStyles.piecelink}>Scenery</h2>
+            </Link>
+            <p>rachel sherman</p>
+                
+   <Link to="/10-27-26">
+  <h2 className={archiveStyles.piecelink}>Proof of Life</h2>
+              </Link>
+              <p>william alexis</p>
+
+    <Link to="/9-22-26">
+  <h2 className={archiveStyles.piecelink}>A-Frame Gorillas</h2>
+              </Link>
+              <p>kevin snyder</p>
+
+     <Link to="/10-6-26">
+  <h2 className={archiveStyles.piecelink}>Keep This Machine Running</h2>
+              </Link>
+              <p>nick porisch</p>
+
+              </div>
+            </div>
+          </div>
+          <br></br>
+          <br></br>
+
+      <h1 className={issueStyles.heading}>Best Microfiction Nominees 2027</h1>
+      <div className={layoutStyles.mission}>
+          <div className={issueStyles.parent}>
+            <div className={issueStyles.bottomMargin}>
+
+ <Link to="/5-26-26">
+<h2 className={archiveStyles.piecelink}>A Beginning with No End</h2>
+            </Link>
+            <p>joel tomfohr</p>
+
+  <Link to="/10-13-26">
+<h2 className={archiveStyles.piecelink}>Let’s Keep it Online</h2>
+            </Link>
+            <p>amy allen</p>
+
+<Link to="/11-3-26">
+<h2 className={archiveStyles.piecelink}>Ballad for the Crop Circle</h2>
+            </Link>
+            <p>gwendolyn hanson</p>
+
+
+  <Link to="/8-11-26">
+<h2 className={archiveStyles.piecelink}>This is Awkward</h2>
+            </Link>
+            <p>jason fraley</p>
+
+ <Link to="/5-19-26">
+          <h2 className={archiveStyles.piecelink}>Paul From the Future</h2>
+                      </Link>
+                      <p>sarp sozdinler</p>
+  
+
+              </div>
+            </div>
+          </div>
+          <br></br>
+          <br></br>
+
+          <h1 className={issueStyles.heading}>Genrepunk Awards Nominees 2027</h1>
+      <div className={layoutStyles.mission}>
+          <div className={issueStyles.parent}>
+            <div className={issueStyles.bottomMargin}>
+
+<Link to="/6-23-26">
+<h2 className={archiveStyles.piecelink}>Waiting on a Dream</h2>
+            </Link>
+            <p>tara manshon</p>
+
+<Link to="/10-28-25">
+            <h2 className={archiveStyles.piecelink}>Imagine a Future Where Nobody Has to Hide Their Tenderness</h2>
+            </Link>
+            <p>justin karcher</p>
+
+<Link to="/12-23-25">
+<h2 className={archiveStyles.piecelink}>Forty-Seven Angles</h2>
+            </Link>
+            <p>raymond brunell</p>
+
+<Link to="/6-2-26">
+<h2 className={archiveStyles.piecelink}>Ars Poetica as Transcription</h2>
+            </Link>
+            <p>claire salvato</p>
+
+ <Link to="/8-19-25/ode/">
+            <h2 className={archiveStyles.piecelink}>ode to the silver screen</h2>
+            </Link>
+            <p>grace sleeman</p>
+
+ <Link to="/11-4-25">
+            <h2 className={archiveStyles.piecelink}>Cadillacs on the Moon</h2>
+            </Link>
+            <p>travis flatt</p>
+
+<Link to="/3-24-26">
+<h2 className={archiveStyles.piecelink}>My Father Bought a Generator in 1997 and It Is Still Running</h2>
+            </Link>
+            <p>oluwanifemi bakare</p>
+
+<Link to="/9-9-25/mars/">
+            <h2 className={archiveStyles.piecelink}>On Mars</h2>
+            </Link>
+            <p>c. rivera</p>
+            
+<Link to="/3-3-26">
+<h2 className={archiveStyles.piecelink}>Still Life With Lithium and Light</h2>
+            </Link>
+            <p>jeffrey heath</p>
+  
+
+              </div>
+            </div>
+          </div>
+          <br></br>
+          <br></br>
+
   <h1 className={issueStyles.heading}>Monarch Awards Nominees 2027</h1>
       <div className={layoutStyles.mission}>
           <div className={issueStyles.parent}>

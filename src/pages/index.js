@@ -50,7 +50,7 @@ const IndexPage = () => {
             <h3 className={indexStyles.postauthor}>Caleb Urlacher</h3>
             <h1 className={indexStyles.posttitle}>all my friends</h1>
           <p className={indexStyles.posttext}>        
-<br></br>my friends sing for the choir in michigan
+my friends sing for the choir in michigan
 <br></br>or wisconsin. they take their shirts off on
 <br></br>the E LINE and tell me about jesus. they 
 <br></br>are in advertisements for defibrillators and

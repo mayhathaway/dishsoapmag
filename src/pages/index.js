@@ -47,32 +47,64 @@ const IndexPage = () => {
         <div className={cx(indexStyles.row, indexStyles.soapRow)}>
         <div className={cx(layoutStyles.content,indexStyles.new)}>
           <div className={indexStyles.missiontwo}>
-            <h3 className={indexStyles.postauthor}>Ed Moorman</h3>
-            <h1 className={indexStyles.posttitle}>Does Anyone Want This Humanoid Ceramic Fish That Devours Everyone I Love?</h1>
+            <h3 className={indexStyles.postauthor}>Agnes Mathie</h3>
+            <h1 className={indexStyles.posttitle}>Given How Embarrassing it Would Be to Care</h1>
           <p className={indexStyles.posttext}>        
-When I was in my twenties, I broke a porcelain sculpture of his egg-spawn that I found in a flea market sandwiched between my apartment and a bakery that always got my order wrong. Every other Saturday morning I wandered the flea market’s aisles, breathing mothball air and looking for vintage milk glass or a green velvet chaise lounge or something equally damning to center my apartment around while my husband, nearing his editor’s deadline and manic, deleted and re-typed the same comma for two and a half hours next door.
+Harper is the right kind of blonde (straightened) and the right kind of tan (white). She’s not getting all A’s in her classes, which is fine, given how embarrassing it would be to care so much about Introduction to Anthropology that you get an A in it. It’s not like she’s struggling to pass, though: she’s not one of those students who’s going to need some extra nice Professor to shepherd them to the Counseling Center, and she’s not about to get suspended for lack of academic progress. Harper would never get suspended.
 <br></br>
-<br></br>Pure white with a delicate coral base, each individual egg a tiny gelatinous pearl, how could I not be drawn towards it? The sculpture was soft and cool to the touch, a motherly instinct that my sister-in-law once said I lacked swelling in my gut as I cradled the ethereal thing in my palms. But only for a moment. My fingers, slick with croissant grease, lost traction on the egg-spawn’s smooth surface. It slipped out of my hands and shattered on the tile.
+<br></br>Harper knows how to dress, and she notices when some other girl, who’s crouched over a few rows in front of her and raising her hand way too much in Intro to Anthro, is wearing a sweater that looks like a Grandma’s sweater–but not, like, in a cool way. In a sad way. In a prematurely old way. 
 <br></br>
-<br></br>Had I been served my typical plain bagel with a blueberry smear, notoriously grease-free, none of this would’ve happened. I’m hesitant to blame the croissant itself, though, as it was a particularly good croissant, an unreplicable culinary experience that provided unexpected relief to a bout of particularly intense morning sickness. Given the chance to go back in time, I’m not sure I’d be able to resist the gravitational pull of my tongue towards that flaky mass. Nor the pull of my greased fingertips towards the intricate details of the egg-spawn.
+<br></br>The uncoolness of the sweater is, in fact, mostly made up by the way the sweater combines with other features of this girl’s person (for example, the fact that if her body ever showed up on Harper’s feed, it would probably be with script over top that said: Body Positivity or Sizes for Every Body!), but Harper doesn’t really decipher this consciously: the intuition of the sweater’s uncoolness just comes to her directly, as objective. She sees the sweater with her eyes. She sees the uncoolness with her eyes. 
 <br></br>
-<br></br>I tried, feebly, to piece together the shards, the croissant grease causing me to drop them over and over again, shards turning into more shards, until I was stopped by the shopkeeper, who, given the circumstances, was forgiving of the entire situation. The ceramic fish-father of the cursed demon eggs, glowering at me from the top shelf, not so much.
+<br></br>Harper doesn’t say anything about the sweater to the girl (whoever she is), because Harper isn’t some kind of children’s-media villain. She does say something about it to Kayla, who’s sitting next to her, and they giggle about it, but the crouched-over girl (whoever she is) doesn’t even hear. There are a few other people who are not the crouched-over girl who do hear, and if you asked Harper, “What if those other kids overheard you?” Harper would probably reply that if they heard it, they knew she was right, and if they had a sweater like that, they should give it back to their Grandma or at least not wear it in public where someone like Harper, who actually knows something about how to competently be in society, can see them doing it. 
 <br></br>
-<br></br>The next day, I got a call from my mother. Her voice was barely audible through her tears, telling me about a fish-creature that broke into my childhood home in the middle of the night and swallowed my father whole—quite a feat for an unbending figurine barely a foot tall. She was next, of course, and then my sisters, my tennis coach, the cashier at Kroger with the snaggle-tooth, and, finally, my husband, who was becoming increasingly annoyed at his place in line of my doomed loved ones but wouldn’t admit to it, which gave me the ick and was only resolved after five and a half weeks of marriage counseling.
+<br></br>Harper pretty much always talks like she’s making a point that everybody ought to know already, like she’s just stating facts. She talks this way, at least, to most people. But not to her Dad. When her Dad calls, she sits on her dorm room bed and her voice goes up a whole octave and she says “Hi, Daddy,” and, “Thanks, Daddy,” and, “I love you, Daddy.” Harper’s not embarrassed about this because she’s her Daddy’s Little Girl, and that’s exactly who she’s supposed to be. Maybe other girls talk to their Dad like their Dad’s their work colleague, but that’s weird and sad: that would be embarrassing. Harper is doing it correctly. 
 <br></br>
-<br></br>When there was no one left to devour, the fish-father appeared on my doorstep. I assume he was waiting for me to develop feelings for someone new or, possibly, for myself, though we both seemed to understand the limitations of his abilities. I was going to leave him outside, like one of those porch geese, but then I noticed the iridescent shimmer in his gills and how it brought out the purple in my drapes, so I placed him on the coffee table instead.
+<br></br>There’s also a correct way to get food at the cafeteria in the dorm, and Harper knows that intuitively, as well. For example, the boy over there, who’s picking the gross-looking sausage patty? He’s publicly revealing that he thinks that sausage patty is desirable: think about that. Harper picks stuff that’s actually desirable. 
 <br></br>
-<br></br>So why do I want to get rid of him, if not to pass on some sort of terrible curse?
+<br></br>Harper isn’t special or uniquely cool or something: she’s just normal and, like, pays attention to how things work.
 <br></br>
-<br></br>Well—he clashes with my new couch.
+<br></br>Now, today in the cafeteria, there are waffle corners that you can get at the buffet. They’re ready-made: it’s not like you have to carry batter over to the waffle makers and put it in there and hover for four whole minutes waiting for it to be done–which would be different. You can just grab these, and remain neutral on whether you think they’re so desirable that it would be worth waiting for them in front of everybody. 
 <br></br>
-<br></br>I should’ve brought a sample square home from the furniture store before committing to such a large purchase, yes, I’ll own up to that much, but it was on sale and this woman with a hawk’s beak for a nose kept circling around me, waiting for me to take my fingers off the tag. I had to act fast—you understand how these things go.
+<br></br>So, Harper grabs three waffle corners–she doesn’t need a whole waffle–and she grabs two little plastic containers of syrup, and she goes to sit with her friends. 
 <br></br>
-<br></br>I’m not entirely sure if he’ll stay with you after you take him, since I’m mostly certain that he’s omnipresent and entirely certain that he’s indestructible (unlike his unborn children, though I suppose even gods are vulnerable in the early stages). He might stay if you make him a shrine or some sort of pedestal. He’s fond of the ornately designed faux-gold encasement that I bought to hide the branding of my tissue box and always seems to glow in the light of my Vanilla Cupcake Yankee candles. On Tuesdays he watches Golden Girls as a pint of Ben & Jerry’s sweats into a puddle in front of his still form. Phish Food is his favorite flavor, unsurprisingly, and I’ve found it best not to disturb his rituals. 
+<br></br>If you look at a waffle a certain way, it appears to be a series of cups. 
 <br></br>
-<br></br>He won’t devour everyone that you love, if that’s what you’re worried about. His behavior seems to be controlled by, not motivated by, revenge. Otherwise, why didn’t he stop me that day in the flea market? Devour me before I destroyed his lineage? Is it possible that he was looking for a way out, unable to find the words to express how estranged he felt from his life? Was he scared of motherhood? Of ruining the lives of those little egg-things through sheer incompetence? Or was he more afraid of being good at it, his PhD collecting dust while he stayed home, waiting to become pregnant for the fourth, fifth time? Did the fish-father imagine endless nights spent soothing wiggling creatures that refused to sleep while his husband typed away at his third bestseller in the attic? When I walked up to his effeminate human-esque legs at the flea market and shattered what he knew to be his life, how long did he mourn before rising from the shards a new, independent being completely untethered from all previous responsibilities—his only worry, now, how he’s going to satiate the ever-hungry urge to take growing inside his porcelain gut?
+<br></br>I guess it’s mostly toddlers who naturally happen upon this way of seeing. The “cups,” for one thing, are very small cups. And the opportunity this cup-vision of the waffle presents is also pretty childish: to drink so many discrete servings of syrup, like it’s orange juice, as one eats one’s breakfast. 
 <br></br>
-<br></br>Again, I’m certain that no harm will come to you or your loved ones if you take this otherworldly ceramic fish-thing off my hands, so please don’t waste your time on trivial thoughts such as those. He’s just too pretty a thing to go unnoticed.
+<br></br>And yet Harper is revealing herself (college freshman), to be someone who sees waffles this way. 
+<br></br>
+<br></br>She’s carefully filling each waffle-cup with syrup, pouring from the first of her two little plastic tubs. She only does a couple cups at a time. This is out of consideration for the waffle. Waffles can’t handle being cups for very long. The syrup tends to disappear into them, and then they slouch off into lumps of sweetened, cooked batter. So if you really want do the cup thing properly, you’ve got to go slowly, deliberately: fill a few, eat a few, fill a few, eat a few. And Harper is doing that: patiently, just these few, and then another few, little servings of syrup. 
+<br></br>
+<br></br>Well, relative to the amount of waffle, each cup is actually a rather large serving of syrup. 
+<br></br>
+<br></br>There’s some kid stuff you’re allowed to do, when you’re in college. Like how all the Cute Girls bring their favorite stuffed animal with them when they move into the dorm, and they pretend to be self-conscious about it, but really it’s a public signal that they’re not threatening or like, too masculine, and that they had a Normal childhood. 
+<br></br>
+<br></br>Maybe this waffle-cup thing is one of those things.
+<br></br>
+<br></br>I don’t know, though….
+<br></br>
+<br></br>Harper is concentrating, serious about her task. She hasn’t fallen completely out of her friends’ conversation, but if you had some kind of chart about how active she was, and you were comparing this breakfast with walking to class or socializing at the house party later, there would be a definite difference. Laura is talking about how off-putting it is that her TA has sweat stains under his arms, and Harper is just, kind of, not saying anything. Not even nodding: yes, of course, Very Bad.
+<br></br>
+<br></br>She’s wrapped up in her waffle-cup project. Focused.
+<br></br>
+<br></br>In this silence, there seems to be a sort of potential. 
+<br></br>
+<br></br>Maybe in the way it speaks to a kind of dedication, a dedication which is also rather reminiscent of a child. 
+<br></br>
+<br></br>Think of a child, carefully stacking blocks. 
+<br></br>
+<br></br>Think of a child, putting on a play crown and a play boa and declaring herself queen of everybody. 
+<br></br>
+<br></br>Somebody’s got to be seeing this. 
+<br></br>
+<br></br>Not Kayla and Laura, probably (in an important way, they can never see Harper doing anything). 
+<br></br>
+<br></br>But probably one of these other kids in this dormitory cafeteria. Like the boy who grabbed the sausage patty, who Harper thinks is gross for not noticing when things are gross. He’s probably sitting by himself. 
+<br></br>
+<br></br>Maybe he feels kind of alone sometimes, like he’s awake already, and everybody else is still coming out of a dream about High School. 
+<br></br>
+<br></br>Maybe he sees Harper and her waffle cups, and he smiles to himself.
 
 
             </p>
@@ -81,7 +113,7 @@ When I was in my twenties, I broke a porcelain sculpture of his egg-spawn that I
           <div className={layoutStyles.content}>
           <div className={indexStyles.missiontwo}>
             <p>
-When not writing, Eddie Elizabeth can be found sculpting faces into cups and other clay things. They received an honorable mention in the 24th and 25th annual Wergle Flomp Humor Poetry Contest and were shortlisted for SmokeLong Quarterly’s Grand Micro Contest in 2025. In 2026, they received an MFA from Georgia College & State University. Their work appears in takahē magazine, Winning Writers, and elsewhere.
+Agnes Mathie teaches philosophy and lives in New York with her husband and two small kids.
 </p>
               </div>
           </div>

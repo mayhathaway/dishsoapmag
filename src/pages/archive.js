@@ -28,6 +28,11 @@ const Masthead = () => {
           <div className={issueStyles.parent}>
             <div className={issueStyles.bottomMargin}>
 
+                <Link to="/12-29-26">
+<h2 className={archiveStyles.piecelink}>Given How Embarrassing it Would Be to Care</h2>
+            </Link>
+            <p>agnes mathie</p>
+
                 <Link to="/12-22-26">
 <h2 className={archiveStyles.piecelink}>Does Anyone Want This Humanoid Ceramic Fish That Devours Everyone I Love?</h2>
             </Link>
